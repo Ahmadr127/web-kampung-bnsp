@@ -1,0 +1,74 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Source Sans 3', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Bebas Neue', Impact, sans-serif;
+    --color-merah: #c1121f;
+    --color-merah-dark: #8a0c16;
+    --color-hijau: #1b4332;
+    --color-hijau-soft: #2d6a4f;
+    --color-krem: #f8f4ef;
+    --color-emas: #d4a017;
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        @apply bg-krem text-hijau antialiased;
+        background-image:
+            radial-gradient(ellipse at top, rgba(193, 18, 31, 0.08), transparent 55%),
+            linear-gradient(180deg, #f8f4ef 0%, #efe8df 100%);
+        min-height: 100vh;
+    }
+}
+
+@layer components {
+    .font-display {
+        font-family: var(--font-display);
+        letter-spacing: 0.04em;
+    }
+
+    .btn-primary {
+        @apply inline-flex items-center justify-center gap-2 rounded-md bg-merah px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-merah-dark focus:outline-none focus:ring-2 focus:ring-merah/40;
+    }
+
+    .btn-secondary {
+        @apply inline-flex items-center justify-center gap-2 rounded-md border border-hijau/20 bg-white/80 px-5 py-2.5 text-sm font-semibold text-hijau transition hover:bg-white focus:outline-none focus:ring-2 focus:ring-hijau/20;
+    }
+
+    .btn-ghost {
+        @apply inline-flex items-center justify-center gap-2 rounded-md px-3 py-2 text-sm font-medium text-hijau/80 transition hover:bg-hijau/5 hover:text-hijau;
+    }
+
+    .input-field {
+        @apply w-full rounded-md border border-hijau/15 bg-white px-3 py-2 text-sm text-hijau shadow-sm outline-none transition focus:border-merah focus:ring-2 focus:ring-merah/20;
+    }
+
+    .label-field {
+        @apply mb-1 block text-sm font-medium text-hijau;
+    }
+
+    .flash-success {
+        @apply rounded-md border border-hijau-soft/30 bg-hijau-soft/10 px-4 py-3 text-sm text-hijau;
+    }
+
+    .flash-error {
+        @apply rounded-md border border-merah/30 bg-merah/10 px-4 py-3 text-sm text-merah-dark;
+    }
+
+    .admin-sidebar-link {
+        @apply flex items-center gap-2 rounded-md px-3 py-2 text-sm text-white/80 transition hover:bg-white/10 hover:text-white;
+    }
+
+    .admin-sidebar-link-active {
+        @apply bg-white/15 text-white;
+    }
+}
