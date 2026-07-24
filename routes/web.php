@@ -7,6 +7,7 @@ use App\Http\Controllers\Admin\LombaController as AdminLombaController;
 use App\Http\Controllers\Admin\PendaftaranController as AdminPendaftaranController;
 use App\Http\Controllers\Admin\SettingController as AdminSettingController;
 use App\Http\Controllers\Auth\LoginController;
+use App\Http\Controllers\Auth\PasswordResetController;
 use App\Http\Controllers\Auth\RegisterController;
 use App\Http\Controllers\LandingController;
 use App\Http\Controllers\LombaController;
@@ -23,6 +24,10 @@ Route::middleware('guest')->group(function () {
     Route::post('/login', [LoginController::class, 'store']);
     Route::get('/register', [RegisterController::class, 'create'])->name('register');
     Route::post('/register', [RegisterController::class, 'store']);
+
+    Route::get('/lupa-password', [PasswordResetController::class, 'request'])->name('password.request');
+    Route::post('/lupa-password/send', [PasswordResetController::class, 'send'])->name('password.send');
+    Route::post('/lupa-password/reset', [PasswordResetController::class, 'reset'])->name('password.reset');
 });
 
 Route::post('/logout', [LoginController::class, 'destroy'])

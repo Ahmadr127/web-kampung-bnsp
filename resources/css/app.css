@@ -56,6 +56,10 @@
         @apply mb-1 block text-sm font-medium text-hijau;
     }
 
+    .password-toggle {
+        @apply mt-2 inline-flex items-center gap-1 text-xs font-semibold text-merah transition hover:text-merah-dark;
+    }
+
     .flash-success {
         @apply rounded-md border border-hijau-soft/30 bg-hijau-soft/10 px-4 py-3 text-sm text-hijau;
     }

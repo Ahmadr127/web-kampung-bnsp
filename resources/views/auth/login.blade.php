@@ -18,6 +18,7 @@
             <div>
                 <label class="label-field" for="password">Password</label>
                 <input id="password" name="password" type="password" class="input-field" required>
+                <button type="button" class="password-toggle" data-password-toggle="password">Lihat</button>
             </div>
             <label class="flex items-center gap-2 text-sm text-hijau/70">
                 <input type="checkbox" name="remember" class="rounded border-hijau/30">
@@ -27,6 +28,10 @@
         </form>
 
         <p class="mt-4 text-center text-sm text-hijau/70">
+            <a href="{{ route('password.request') }}" class="font-semibold text-merah hover:underline">Lupa password?</a>
+        </p>
+
+        <p class="mt-2 text-center text-sm text-hijau/70">
             Belum punya akun?
             <a href="{{ route('register') }}" class="font-semibold text-merah hover:underline">Daftar</a>
         </p>

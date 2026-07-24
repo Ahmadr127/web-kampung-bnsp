@@ -28,16 +28,22 @@
             <div>
                 <label class="label-field" for="password">Password</label>
                 <input id="password" name="password" type="password" class="input-field" required>
+                <button type="button" class="password-toggle" data-password-toggle="password">Lihat</button>
                 @error('password') <p class="mt-1 text-xs text-merah">{{ $message }}</p> @enderror
             </div>
             <div>
                 <label class="label-field" for="password_confirmation">Konfirmasi Password</label>
                 <input id="password_confirmation" name="password_confirmation" type="password" class="input-field" required>
+                <button type="button" class="password-toggle" data-password-toggle="password_confirmation">Lihat</button>
             </div>
             <button type="submit" class="btn-primary w-full">Buat Akun</button>
         </form>
 
         <p class="mt-4 text-center text-sm text-hijau/70">
+            <a href="{{ route('password.request') }}" class="font-semibold text-merah hover:underline">Lupa password?</a>
+        </p>
+
+        <p class="mt-2 text-center text-sm text-hijau/70">
             Sudah punya akun?
             <a href="{{ route('login') }}" class="font-semibold text-merah hover:underline">Masuk</a>
         </p>
