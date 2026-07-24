@@ -51,7 +51,7 @@ Aplikasi berbasis web untuk:
 |-------|--------|
 | `laravel/framework` | Framework utama (routing, auth session, Eloquent, Mail, Validation) |
 | `barryvdh/laravel-dompdf` | Generate & unduh PDF sertifikat juara |
-| Laravel Mail (`MAIL_MAILER=log` untuk demo lokal) | Email konfirmasi pendaftaran |
+| Laravel Mail  | Email Lupa Password |
 | WhatsApp `wa.me` | Tautan chat panitia (library/komponen eksternal berbasis URL) |
 | Tailwind CSS 4 + Vite | UI responsive |
 | PHPUnit | Pengujian otomatis |
